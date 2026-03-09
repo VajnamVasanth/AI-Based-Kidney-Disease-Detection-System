@@ -1,0 +1,58 @@
+{
+    "cyst": {
+        "train": {
+            "patients": 50,
+            "images": 2487
+        },
+        "val": {
+            "patients": 11,
+            "images": 690
+        },
+        "test": {
+            "patients": 11,
+            "images": 532
+        }
+    },
+    "normal": {
+        "train": {
+            "patients": 33,
+            "images": 3589
+        },
+        "val": {
+            "patients": 7,
+            "images": 579
+        },
+        "test": {
+            "patients": 8,
+            "images": 909
+        }
+    },
+    "stone": {
+        "train": {
+            "patients": 43,
+            "images": 1078
+        },
+        "val": {
+            "patients": 9,
+            "images": 166
+        },
+        "test": {
+            "patients": 10,
+            "images": 133
+        }
+    },
+    "tumor": {
+        "train": {
+            "patients": 18,
+            "images": 1636
+        },
+        "val": {
+            "patients": 4,
+            "images": 187
+        },
+        "test": {
+            "patients": 5,
+            "images": 460
+        }
+    }
+}

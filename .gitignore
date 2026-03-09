@@ -1,0 +1,31 @@
+# Python environment and cache
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large datasets and generated artifacts
+# Keep metadata_patient_split CSV/JSON if you want, but ignore heavy image folders.
+data/raw/
+data/preprocessed/
+data/processed_patient_split/
+
+# Model checkpoints and trained weights
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Training outputs/logs
+notebooks/results/
+*.log
